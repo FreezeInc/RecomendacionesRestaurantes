@@ -1,0 +1,104 @@
+nombre,ciudad,tipo_cocina,rating,reseñas,precio,delivery,reserva
+La Picá de Juanito,Santiago,Chilena,4.7,320,2,Sí,No
+Donde la Tía Rosa,Concepción,Mariscos,4.5,180,2,Sí,No
+Pizza Nostra,Valparaíso,Italiana,4.8,540,3,Sí,Sí
+Sushi Mori,Santiago,Japonesa,4.6,420,3,Sí,Sí
+El Rincón del Asado,Temuco,Parrilladas,4.9,610,3,No,Sí
+Veggie Love,Viña del Mar,Vegana,4.4,210,2,Sí,No
+Café Austral,Puerto Montt,Café,4.5,150,1,No,No
+Pasta e Basta,Santiago,Italiana,4.8,720,3,Sí,Sí
+Wok Express,La Serena,China,4.3,195,2,Sí,No
+Sabores del Maule,Talca,Chilena,4.6,260,2,No,Sí
+La Terraza del Lago,Villarrica,Internacional,4.7,310,3,Sí,Sí
+El Buen Sabor,Osorno,Chilena,4.4,175,2,Sí,No
+Trattoria del Puerto,Valparaíso,Italiana,4.9,480,3,Sí,Sí
+Emporio Natural,Santiago,Saludable,4.5,240,2,Sí,No
+El Pescador Feliz,Coquimbo,Mariscos,4.7,330,3,No,Sí
+La Cabaña del Lago,Puerto Varas,Parrilladas,4.8,520,4,Sí,Sí
+SushiZen,Antofagasta,Japonesa,4.6,295,3,Sí,Sí
+La Olla Chilota,Castro,Mariscos,4.9,410,3,Sí,No
+Café del Parque,Santiago,Café,4.3,160,2,Sí,No
+Ramen House,Santiago,Japonesa,4.5,280,3,Sí,Sí
+La Misión,Valdivia,Internacional,4.8,340,3,Sí,Sí
+Tacos del Sur,Concepción,Mexicana,4.4,190,2,Sí,No
+Bistró del Mar,Viña del Mar,Mariscos,4.7,410,3,No,Sí
+Asador Criollo,Temuco,Parrilladas,4.6,380,3,Sí,Sí
+Casa Italia,Valparaíso,Italiana,4.9,510,4,Sí,Sí
+Sabores de la Tierra,Santiago,Chilena,4.5,260,2,No,No
+Panda Wok,La Serena,China,4.3,180,2,Sí,No
+La Parrilla del Bosque,Osorno,Parrilladas,4.7,340,3,No,Sí
+Green Bowl,Santiago,Saludable,4.6,210,2,Sí,No
+Sushi Go!,Concepción,Japonesa,4.5,310,3,Sí,Sí
+Dulce Tentación,Viña del Mar,Repostería,4.8,430,3,Sí,No
+Brisas del Lago,Villarrica,Internacional,4.7,260,3,No,Sí
+Café Central,Temuco,Café,4.4,150,2,Sí,No
+Tierra y Mar,Coquimbo,Mariscos,4.6,290,3,Sí,Sí
+Pizzería Romana,Santiago,Italiana,4.9,760,3,Sí,Sí
+El Asador del Valle,Talca,Parrilladas,4.8,420,3,No,Sí
+Casa del Sabor,Valdivia,Chilena,4.7,310,3,Sí,No
+Wok House,Antofagasta,China,4.4,170,2,Sí,No
+Café Sur,Puerto Montt,Café,4.5,180,2,Sí,No
+La Marisquera,Coquimbo,Mariscos,4.9,450,3,Sí,Sí
+Rincón Peruano,Santiago,Peruana,4.7,290,3,Sí,Sí
+El Fogón del Sur,Concepción,Chilena,4.5,220,2,No,No
+Bonsai Sushi,Temuco,Japonesa,4.8,360,3,Sí,Sí
+Delicias del Mar,Valparaíso,Mariscos,4.7,380,3,Sí,No
+Café Andino,La Serena,Café,4.4,150,1,No,No
+Los Robles,Osorno,Parrilladas,4.6,330,3,Sí,Sí
+Tribu Verde,Santiago,Vegana,4.5,250,2,Sí,No
+La Huerta Natural,Valdivia,Saludable,4.7,280,2,Sí,No
+Donde Pepe,Temuco,Chilena,4.6,230,2,Sí,No
+Pan y Cacao,Santiago,Repostería,4.8,410,3,Sí,Sí
+Bella Napoli,Viña del Mar,Italiana,4.9,640,3,Sí,Sí
+Sabores del Norte,Antofagasta,Internacional,4.7,330,3,Sí,Sí
+La Picá del Puerto,Coquimbo,Mariscos,4.8,390,3,No,Sí
+Café Aroma,Concepción,Café,4.5,200,2,Sí,No
+Yokohama Sushi,Santiago,Japonesa,4.8,510,3,Sí,Sí
+El Buen Paladar,Valparaíso,Chilena,4.6,270,2,Sí,No
+Sabor y Alma,Valdivia,Internacional,4.7,300,3,Sí,Sí
+Dulce Patria,Santiago,Repostería,4.9,720,4,Sí,Sí
+Wok Station,La Serena,China,4.5,190,2,Sí,No
+El Grill,Temuco,Parrilladas,4.7,360,3,No,Sí
+Restaurante Mapu,Santiago,Chilena,4.8,480,3,Sí,Sí
+La Casa del Sushi,Concepción,Japonesa,4.6,280,3,Sí,Sí
+Delicias de Mar y Tierra,Viña del Mar,Internacional,4.9,540,4,Sí,Sí
+Café del Río,Valdivia,Café,4.5,210,2,Sí,No
+La Parrilla Austral,Puerto Montt,Parrilladas,4.8,420,3,Sí,Sí
+Sabores Andinos,La Serena,Chilena,4.6,260,2,Sí,No
+Tierra Firme,Santiago,Internacional,4.7,330,3,Sí,Sí
+El Rinconcito del Lago,Villarrica,Chilena,4.6,280,3,No,Sí
+Trattoria Bella Vita,Valparaíso,Italiana,4.9,610,4,Sí,Sí
+Mar de Sabores,Coquimbo,Mariscos,4.8,450,3,Sí,Sí
+La Picá del Norte,Antofagasta,Chilena,4.5,210,2,Sí,No
+Café Cultural,Concepción,Café,4.4,160,2,Sí,No
+Sakura Sushi,Valdivia,Japonesa,4.7,290,3,Sí,Sí
+El Bosque Grill,Temuco,Parrilladas,4.6,340,3,No,Sí
+Sabores del Valle,Talca,Chilena,4.8,400,3,Sí,Sí
+Panadería Dulce Hogar,Santiago,Repostería,4.5,230,2,Sí,No
+Donde Mario,Valparaíso,Chilena,4.7,310,3,No,Sí
+Rincón Saludable,Viña del Mar,Saludable,4.6,250,2,Sí,No
+La Taberna del Puerto,Coquimbo,Mariscos,4.9,500,3,Sí,Sí
+Café Libertad,Temuco,Café,4.4,180,2,Sí,No
+Sabor Peruano,Santiago,Peruana,4.7,310,3,Sí,Sí
+El Fogón del Lago,Villarrica,Parrilladas,4.8,390,3,No,Sí
+Pasta Mía,Concepción,Italiana,4.9,520,4,Sí,Sí
+Ramen Time,La Serena,Japonesa,4.5,240,3,Sí,No
+El Bistró,Valdivia,Internacional,4.8,370,3,Sí,Sí
+Marina del Pacífico,Viña del Mar,Mariscos,4.9,600,4,Sí,Sí
+Pan y Miel,Santiago,Repostería,4.7,260,2,Sí,No
+Donde Chiloé,Castro,Chilena,4.8,350,3,Sí,Sí
+Green Soul,Concepción,Vegana,4.5,240,2,Sí,No
+Parrilla del Mar,Coquimbo,Mariscos,4.7,330,3,No,Sí
+La Trufa Negra,Valparaíso,Internacional,4.9,480,4,Sí,Sí
+Tierra Viva,Santiago,Saludable,4.6,300,2,Sí,Sí
+Donde Anita,Osorno,Chilena,4.5,220,2,Sí,No
+Sabores del Lago,Villarrica,Internacional,4.8,370,3,Sí,Sí
+Pizzería Don Luigi,Concepción,Italiana,4.9,530,3,Sí,Sí
+Café Patagonia,Puerto Montt,Café,4.5,200,2,Sí,No
+La Mar y Tierra,Valdivia,Mariscos,4.7,310,3,Sí,Sí
+Dulce Cacao,Santiago,Repostería,4.8,440,3,Sí,Sí
+El Buen Gusto,Temuco,Chilena,4.6,270,2,Sí,No
+Sushi Park,Antofagasta,Japonesa,4.7,320,3,Sí,Sí
+Casa Verde,Viña del Mar,Vegana,4.5,210,2,Sí,No
+Café Horizonte,Santiago,Café,4.6,250,2,Sí,No
+Don Asado,Concepción,Parrilladas,4.8,400,3,Sí,Sí
